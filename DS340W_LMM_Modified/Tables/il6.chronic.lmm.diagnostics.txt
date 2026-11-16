@@ -1,0 +1,44 @@
+Marker: il6 
+Analysis: chronic 
+Participants: 19 
+Biological timepoint observations: 37 
+Singular fit: FALSE 
+
+Linear mixed model fit by REML. t-tests use Satterthwaite's method ['lmerModLmerTest']
+Formula: fixed
+   Data: d
+Control: lme4::lmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+REML criterion at convergence: 235.3
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-2.29473 -0.27944 -0.06496  0.17613  3.01175 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ id       (Intercept) 48.77    6.983   
+ Residual             16.29    4.036   
+Number of obs: 37, groups:  id, 19
+
+Fixed effects:
+                  Estimate Std. Error      df t value Pr(>|t|)  
+(Intercept)         4.2316     1.8729 23.3681   2.259   0.0335 *
+time                1.0598     1.3408 16.3527   0.790   0.4406  
+time:rpe.centered   0.6973     0.6600 20.9302   1.057   0.3027  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) time  
+time        -0.375       
+tm:rp.cntrd -0.013  0.006
+
+
+Random effects:
+ Groups   Name        Std.Dev.
+ id       (Intercept) 6.9834  
+ Residual             4.0355  
+
+Convergence messages:
+NULL

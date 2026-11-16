@@ -1,0 +1,54 @@
+Marker: igf1 
+Analysis: acute 
+Participants: 20 
+Biological timepoint observations: 78 
+Singular fit: FALSE 
+
+Linear mixed model fit by REML. t-tests use Satterthwaite's method ['lmerModLmerTest']
+Formula: fixed
+   Data: d
+Control: lme4::lmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+REML criterion at convergence: 759.5
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-5.1335 -0.2279 -0.0023  0.3269  1.9294 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ id       (Intercept) 11721.0  108.26  
+ Residual               679.7   26.07  
+Number of obs: 78, groups:  id, 20
+
+Fixed effects:
+                          Estimate Std. Error       df t value Pr(>|t|)    
+(Intercept)               101.7620    24.9633  19.7136   4.076 0.000603 ***
+week                       15.9379     8.4072  52.0518   1.896 0.063553 .  
+session                    15.2359     8.4618  52.0152   1.801 0.077575 .  
+rpe.centered                0.9124    13.7023  19.7493   0.067 0.947579    
+week:session              -16.7630    11.8161  52.0152  -1.419 0.161962    
+week:rpe.centered          -3.3763     4.6314  52.0595  -0.729 0.469273    
+session:rpe.centered       -1.4156     4.6678  52.0152  -0.303 0.762886    
+week:session:rpe.centered   8.0177     6.5009  52.0152   1.233 0.223000    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) week   sessin rp.cnt wk:sss wk:rp. sssn:.
+week        -0.175                                          
+session     -0.169  0.503                                   
+rpe.centerd  0.023  0.010  0.005                            
+week:sessin  0.121 -0.703 -0.716 -0.004                     
+wk:rp.cntrd  0.010 -0.015 -0.015 -0.177  0.001              
+sssn:rp.cnt  0.005 -0.015 -0.029 -0.170  0.021  0.504       
+wk:sssn:rp. -0.004  0.001  0.021  0.122 -0.002 -0.702 -0.718
+
+
+Random effects:
+ Groups   Name        Std.Dev.
+ id       (Intercept) 108.26  
+ Residual              26.07  
+
+Convergence messages:
+NULL

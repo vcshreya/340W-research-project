@@ -1,0 +1,54 @@
+Marker: il6 
+Analysis: acute 
+Participants: 20 
+Biological timepoint observations: 78 
+Singular fit: FALSE 
+
+Linear mixed model fit by REML. t-tests use Satterthwaite's method ['lmerModLmerTest']
+Formula: fixed
+   Data: d
+Control: lme4::lmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+REML criterion at convergence: 331.7
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.7401 -0.5228 -0.0436  0.6108  2.2313 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ id       (Intercept) 41.459   6.439   
+ Residual              1.286   1.134   
+Number of obs: 78, groups:  id, 20
+
+Fixed effects:
+                          Estimate Std. Error       df t value Pr(>|t|)   
+(Intercept)                4.31371    1.46423 18.88958   2.946  0.00833 **
+week                      -0.45663    0.36580 52.00054  -1.248  0.21752   
+session                    0.69498    0.36815 51.98052   1.888  0.06465 . 
+rpe.centered               0.92688    0.80354 18.90873   1.153  0.26308   
+week:session               0.71129    0.51408 51.98052   1.384  0.17239   
+week:rpe.centered          0.31261    0.20152 52.00469   1.551  0.12691   
+session:rpe.centered      -0.16878    0.20308 51.98052  -0.831  0.40971   
+week:session:rpe.centered -0.03162    0.28284 51.98052  -0.112  0.91140   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) week   sessin rp.cnt wk:sss wk:rp. sssn:.
+week        -0.130                                          
+session     -0.126  0.503                                   
+rpe.centerd  0.025  0.007  0.004                            
+week:sessin  0.090 -0.703 -0.716 -0.003                     
+wk:rp.cntrd  0.007 -0.015 -0.015 -0.131  0.001              
+sssn:rp.cnt  0.004 -0.015 -0.029 -0.126  0.021  0.504       
+wk:sssn:rp. -0.003  0.001  0.021  0.091 -0.002 -0.702 -0.718
+
+
+Random effects:
+ Groups   Name        Std.Dev.
+ id       (Intercept) 6.4389  
+ Residual             1.1342  
+
+Convergence messages:
+NULL

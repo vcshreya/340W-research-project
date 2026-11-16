@@ -1,0 +1,44 @@
+Marker: bdnf 
+Analysis: chronic 
+Participants: 19 
+Biological timepoint observations: 37 
+Singular fit: FALSE 
+
+Linear mixed model fit by REML. t-tests use Satterthwaite's method ['lmerModLmerTest']
+Formula: fixed
+   Data: d
+Control: lme4::lmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e+05))
+
+REML criterion at convergence: 207.2
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.4048 -0.5102 -0.2557  0.4225  3.8752 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ id       (Intercept)  1.605   1.267   
+ Residual             17.810   4.220   
+Number of obs: 37, groups:  id, 19
+
+Fixed effects:
+                  Estimate Std. Error      df t value Pr(>|t|)    
+(Intercept)        11.6079     1.0384 33.8447  11.179 6.63e-13 ***
+time                1.3084     1.3897 17.7668   0.942    0.359    
+time:rpe.centered  -0.4676     0.5410 33.7650  -0.864    0.394    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) time  
+time        -0.689       
+tm:rp.cntrd -0.002 -0.008
+
+
+Random effects:
+ Groups   Name        Std.Dev.
+ id       (Intercept) 1.2668  
+ Residual             4.2202  
+
+Convergence messages:
+NULL
