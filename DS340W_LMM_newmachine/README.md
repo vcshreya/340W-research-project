@@ -16,7 +16,7 @@ source("setup.R")     # once per new machine: install/check CRAN dependencies
 source("run_all.R")   # run the full, reproducible analysis
 ```
 
-No Stan, CmdStanR, C++, Python, or other study-specific software is needed for this **frequentist** version. The packages used are `readxl`, `dplyr`, `tidyr`, `lme4`, `lmerTest`, `emmeans`, and `ggplot2`. Dependencies of those packages are installed by R as necessary. The package-install step requires an internet connection and may require lab computer privileges.
+No Stan, CmdStanR, C++, Python, or other study-specific software is needed for this **frequentist** version. The packages used are `readxl`, `dplyr`, `tidyr`, `lme4`, `lmerTest`, `emmeans`, and `ggplot2`. Dependencies of those packages are installed by R as necessary. 
 
 ## What each file does
 
@@ -40,7 +40,7 @@ No Stan, CmdStanR, C++, Python, or other study-specific software is needed for t
 - **Satterthwaite** degrees of freedom are specified in `emmeans` for consistent contrasts across machines, regardless of whether `pbkrtest` is available. Wald 95% coefficient intervals are written to CSV.
 - The plotted blue lines are **observed means**, not fitted LMM predictions.
 
-This reanalysis is **not identical** to the parent Bayesian random-slope analysis. Interpretation should account for estimation method, random-effects specification, and possible differences in package versions. Inspect diagnostics and report meaningful differences instead of asserting a perfect reproduction.
+This reanalysis is **not identical** to the parent Bayesian random-slope analysis. Interpretation should account for estimation method, random-effects specification, and possible differences in package versions. 
 
 ## Automatically generated output
 
@@ -64,5 +64,5 @@ list.files("Plots")
 - `Cannot open file ...`: open the `.Rproj` file in the extracted root, not a script from a different folder.
 - `there is no package called ...`: run `source("setup.R")` on an internet-connected computer. 
 - `anova` / `VarCorr`: the corrected functions use `stats::anova` and `lme4::VarCorr` explicitly.
-- If results slightly differ from previously submitted tables, compare `Tables/run_log.txt`, inspect the new tables, and use the same version of the analysis in your paper. **Do not silently substitute old saved results.**
-- Large differences or singular fits require statistical review; `run_all.R` does not guarantee that every statistical assumption is met.
+- If results slightly differ from previously submitted tables, compare `Tables/run_log.txt`, inspect the new tables, and use the same version of the analysis in your paper. 
+- Large differences or singular fits require statistical review
