@@ -66,7 +66,3 @@ list.files("Plots")
 - `anova` / `VarCorr`: the corrected functions use `stats::anova` and `lme4::VarCorr` explicitly.
 - If results slightly differ from previously submitted tables, compare `Tables/run_log.txt`, inspect the new tables, and use the same version of the analysis in your paper. **Do not silently substitute old saved results.**
 - Large differences or singular fits require statistical review; `run_all.R` does not guarantee that every statistical assumption is met.
-
-## Validation status
-
-The workbook contents, file layout and paths were checked while packaging, and the required source files are included. **The R models were not executable in the packaging environment because R was unavailable.** Perform a clean-machine test in RStudio before the graded recording. This repository is designed for reproducibility but is not a guarantee of zero installation/runtime errors on an unknown lab computer.
