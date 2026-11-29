@@ -52,8 +52,6 @@ Running `run_all.R` creates these folders on the new computer (they are excluded
 | `Tables/` | Coefficients, sequential ANOVA, marginal means, contrasts, diagnostics; biomarker correlation results; `run_log.txt` recording R/package versions |
 | `Plots/` | Eight participant response plots and eight residual plots as PDFs |
 
-For the course video, **start Zoom recording before navigating to GitHub**, download/extract the repository while recording, run both console commands, let each team member explain their own part, and open actual generated CSVs/PDFs that match the paper. Confirm all teammates appear on webcam per the rubric.
-
 ## Quick checks and troubleshooting
 
 ```r
@@ -64,7 +62,7 @@ list.files("Plots")
 ```
 
 - `Cannot open file ...`: open the `.Rproj` file in the extracted root, not a script from a different folder.
-- `there is no package called ...`: run `source("setup.R")` on an internet-connected computer. If installs are blocked, ask the computer lab administrator.
+- `there is no package called ...`: run `source("setup.R")` on an internet-connected computer. 
 - `anova` / `VarCorr`: the corrected functions use `stats::anova` and `lme4::VarCorr` explicitly.
 - If results slightly differ from previously submitted tables, compare `Tables/run_log.txt`, inspect the new tables, and use the same version of the analysis in your paper. **Do not silently substitute old saved results.**
 - Large differences or singular fits require statistical review; `run_all.R` does not guarantee that every statistical assumption is met.
