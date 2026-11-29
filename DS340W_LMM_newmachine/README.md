@@ -1,14 +1,13 @@
-# DS 340W — Cross-platform linear mixed-effects reanalysis
+# DS 340W — linear mixed-effects reanalysis
 
-This repository provides the **frequentist linear mixed-effects** reanalysis of circulating BDNF, IGF-1, CatB, and IL-6 in the resistance-training parent study. It uses the original Excel workbook and has **no Mac-only or Windows-only paths**. The code is intended for a clean RStudio installation on either operating system.
+This repository provides the **frequentist linear mixed-effects** reanalysis of circulating BDNF, IGF-1, CatB, and IL-6 in the resistance-training parent study. 
 
-## Fresh-machine requirements
+## To run on your own machine: 
 
 1. **Install R 4.2 or newer** from https://cran.r-project.org/ (R includes `Rscript`).
 2. **Install RStudio Desktop** from https://posit.co/download/rstudio-desktop/ . It is an IDE; install R first.
-3. **Connect to the internet** for the one-time R package installation. Some university machines restrict installing software or downloading packages; check permissions before the recording.
-4. Download this whole GitHub repository using **Code → Download ZIP**. Extract the ZIP fully; **do not run scripts inside the ZIP or upload only the `.R` files**.
-5. In the extracted folder, double-click `DS340W_LMM_GitHub_Ready.Rproj` to open it in RStudio. The Console's working directory should be this folder.
+3. Download this whole GitHub repository using **Code → Download ZIP**. Extract the ZIP fully; **do not run scripts inside the ZIP or upload only the `.R` files**.
+5. In the extracted folder, double-click `DS340W_LMM_newmachine.Rproj` to open it in RStudio. The Console's working directory should be this folder.
 
 In the RStudio **Console** run these **two commands** in order:
 
