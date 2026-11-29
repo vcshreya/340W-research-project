@@ -62,7 +62,7 @@ list.files("Plots")
 ```
 
 - `Cannot open file ...`: open the `.Rproj` file in the extracted root, not a script from a different folder.
-- `there is no package called ...`: run `source("setup.R")` on an internet-connected computer. 
+- `there is no package called ...`: run `source("setup.R")` on your machine. 
 - `anova` / `VarCorr`: the corrected functions use `stats::anova` and `lme4::VarCorr` explicitly.
 - If results slightly differ from previously submitted tables, compare `Tables/run_log.txt`, inspect the new tables, and use the same version of the analysis in your paper. 
 - Large differences or singular fits require statistical review
