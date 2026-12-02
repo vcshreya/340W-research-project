@@ -40,8 +40,6 @@ No Stan, CmdStanR, C++, Python, or other study-specific software is needed for t
 - **Satterthwaite** degrees of freedom are specified in `emmeans` for consistent contrasts across machines, regardless of whether `pbkrtest` is available. Wald 95% coefficient intervals are written to CSV.
 - The plotted blue lines are **observed means**, not fitted LMM predictions.
 
-This reanalysis is **not identical** to the parent Bayesian random-slope analysis. Interpretation should account for estimation method, random-effects specification, and possible differences in package versions. 
-
 ## Automatically generated output
 
 Running `run_all.R` creates these folders on the new computer (they are excluded from GitHub by `.gitignore`):
@@ -65,4 +63,3 @@ list.files("Plots")
 - `there is no package called ...`: run `source("setup.R")` on your machine. 
 - `anova` / `VarCorr`: the corrected functions use `stats::anova` and `lme4::VarCorr` explicitly.
 - If results slightly differ from previously submitted tables, compare `Tables/run_log.txt`, inspect the new tables, and use the same version of the analysis in your paper. 
-- Large differences or singular fits require statistical review
